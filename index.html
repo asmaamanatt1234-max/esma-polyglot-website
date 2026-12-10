@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Esma Polyglot | Online Fransızca ve İngilizce Dersleri</title>
+  <meta name="description" content="Fransızca ve İngilizce online özel ve grup dersleri. Oturum (A2/B1/B2), DELF/TCF, iş ve günlük hayat için sana özel plan. Ücretsiz tanışma dersi.">
+  <meta property="og:title" content="Esma Polyglot | Fransızca ve İngilizce Dersleri">
+  <meta property="og:description" content="Sana özel planla online Fransızca ve İngilizce. Ücretsiz tanışma dersi.">
+  <meta property="og:image" content="assets/img/esma.webp">
+  <meta name="theme-color" content="#14213d">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2314213d'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-style='italic' font-size='40' fill='%23e0b23a'%3EE%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="header" id="top">
+  <div class="wrap header__in">
+    <a class="logo" href="#top" id="logo">Esma <span>polyglot</span></a>
+    <nav class="nav" id="nav">
+      <a href="#dersler" data-i18n="nav.lessons">Dersler</a>
+      <a href="#fiyatlar" data-i18n="nav.prices">Fiyatlar</a>
+      <a href="#pdf" data-i18n="nav.pdf">Ücretsiz PDF</a>
+      <a href="#hakkimda" data-i18n="nav.about">Hakkımda</a>
+      <a href="#sss" data-i18n="nav.faq">SSS</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" id="lang-tr" data-lang="tr" aria-pressed="true">TR</button>
+      <button type="button" id="lang-en" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" id="lang-fr" data-lang="fr" aria-pressed="false">FR</button>
+    </div>
+    <a class="btn btn--sm header__cta" href="#iletisim" id="header-cta" data-i18n="cta.trial">Ücretsiz deneme dersi</a>
+    <button class="menu-btn" id="menu-btn" aria-label="Menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div>
+        <p class="eyebrow" data-i18n="hero.eyebrow">Online Fransızca &amp; İngilizce dersleri</p>
+        <h1 data-i18n-html="hero.title">Fransızca ve İngilizce, <em>sana özel</em> bir planla.</h1>
+        <p class="hero__lead" data-i18n="hero.lead">Oturum, DELF, iş ya da günlük hayat. Kitap yok, ezber yok. Senin hedefine göre hazırladığım notlarla, birebir ya da küçük grupta öğreniyorsun.</p>
+        <div class="hero__cta">
+          <a class="btn btn--gold" href="#iletisim" id="hero-cta-trial" data-i18n="cta.trial">Ücretsiz deneme dersi</a>
+          <a class="btn btn--ghost" href="#fiyatlar" id="hero-cta-prices" data-i18n="cta.prices">Fiyatları gör</a>
+        </div>
+        <div class="facts">
+          <div><b>1 <span data-i18n="facts.hour">saat</span></b><small data-i18n="facts.hourSub">Google Meet'te ders</small></div>
+          <div><b>10</b><small data-i18n="facts.pack">derslik paketler</small></div>
+          <div><b>A1→C1</b><small data-i18n="facts.levels">her seviye</small></div>
+        </div>
+      </div>
+      <div class="hero__art" aria-hidden="true">
+        <div class="hero__sun"></div>
+        <div class="hero__arch"></div>
+        <img class="hero__img" src="assets/img/esma.webp" alt="" width="560" height="1067">
+        <div class="chip chip--1"><b>🇫🇷 « Ça me va »</b><span>🇹🇷 Bana uyar</span></div>
+        <div class="chip chip--2"><b>🇬🇧 “I'm on my way”</b><span>🇹🇷 Yoldayım</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TWO LANGUAGES -->
+  <section class="section section--paper" id="dersler">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow" data-i18n="langs.eyebrow">İki dil, tek öğretmen</p>
+        <h2 data-i18n-html="langs.title">Hangi dili <em>öğrenmek</em> istiyorsun?</h2>
+      </div>
+      <div class="langs">
+        <article class="lcard reveal">
+          <div class="lcard__flag">🇫🇷</div>
+          <h3 data-i18n="fr.title">Fransızca</h3>
+          <p class="lcard__for" data-i18n="fr.for">Fransa'da hayat kuranlar ve Fransızcaya sıfırdan başlayanlar için.</p>
+          <ul class="ticks">
+            <li data-i18n="fr.l1">Oturum için A2 / B1 / B2 hazırlık</li>
+            <li data-i18n="fr.l2">DELF ve TCF sınavları</li>
+            <li data-i18n="fr.l3">Préfecture, doktor, okul, iş: gerçek hayat cümleleri</li>
+            <li data-i18n="fr.l4">Konuşma: donup kalmadan cevap vermek</li>
+          </ul>
+          <span class="lcard__big">Bonjour</span>
+        </article>
+        <article class="lcard reveal">
+          <div class="lcard__flag">🇬🇧</div>
+          <h3 data-i18n="en.title">İngilizce</h3>
+          <p class="lcard__for" data-i18n="en.for">Dünyanın her yerinden, her seviyeden öğrenciler için.</p>
+          <ul class="ticks">
+            <li data-i18n="en.l1">Akıcı konuşma ve telaffuz</li>
+            <li data-i18n="en.l2">IELTS ve TOEFL hazırlık</li>
+            <li data-i18n="en.l3">İş İngilizcesi: toplantı, e-posta, mülakat</li>
+            <li data-i18n="en.l4">Seyahat ve günlük hayat</li>
+          </ul>
+          <span class="lcard__big">Hello</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section section--navy">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow" data-i18n="how.eyebrow">Nasıl çalışıyor?</p>
+        <h2 data-i18n-html="how.title">Üç adımda <em>başla</em>.</h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <span class="step__n">01</span>
+          <h3 data-i18n="how.s1t">Bana yaz</h3>
+          <p data-i18n="how.s1p">Hedefini ve seviyeni söyle. Sınav mı, iş mi, günlük hayat mı? İki cümle yeter.</p>
+        </div>
+        <div class="step reveal">
+          <span class="step__n">02</span>
+          <h3 data-i18n="how.s2t">Ücretsiz tanışma dersi</h3>
+          <p data-i18n="how.s2p">15–30 dakikada seviyene bakıyorum ve sana özel planını çıkarıyorum.</p>
+        </div>
+        <div class="step reveal">
+          <span class="step__n">03</span>
+          <h3 data-i18n="how.s3t">10 derslik planın</h3>
+          <p data-i18n="how.s3p">Sabit gün ve saatlerde, Google Meet'te. İstersen ders kaydediliyor, notların hep elinde.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICES -->
+  <section class="section" id="fiyatlar">
+    <div class="wrap">
+      <div class="head head--center reveal">
+        <p class="eyebrow" data-i18n="price.eyebrow">Fiyatlar</p>
+        <h2 data-i18n-html="price.title">Net fiyat, <em>sürpriz yok</em>.</h2>
+        <p data-i18n="price.lead">Fransızca ve İngilizce için aynı. Bütün dersler 10 derslik paket olarak, baştan planlanıyor.</p>
+      </div>
+      <div class="prices">
+        <article class="price reveal">
+          <h3 data-i18n="price.trialT">Tanışma dersi</h3>
+          <p class="price__desc" data-i18n="price.trialD">Seviyeni görelim, hedefini konuşalım.</p>
+          <div class="price__amount" data-i18n="price.free">Ücretsiz</div>
+          <p class="price__per" data-i18n="price.trialPer">15–30 dakika · bir kez</p>
+          <ul class="ticks">
+            <li data-i18n="price.t1">Seviye tespiti</li>
+            <li data-i18n="price.t2">Sana özel öneri</li>
+            <li data-i18n="price.t3">Hiçbir zorunluluk yok</li>
+          </ul>
+          <a class="btn btn--ghost" href="#iletisim" id="price-cta-trial" data-i18n="price.trialCta">Tanışma dersi al</a>
+        </article>
+        <article class="price price--main reveal">
+          <span class="price__tag" data-i18n="price.popular">En çok seçilen</span>
+          <h3 data-i18n="price.privT">Özel ders</h3>
+          <p class="price__desc" data-i18n="price.privD">Birebir, tamamen senin hedefine göre.</p>
+          <div class="price__amount">550 <small>TL</small></div>
+          <p class="price__per" data-i18n="price.privPer">ders başı, A1'den başlıyor · seviyeye göre</p>
+          <ul class="ticks">
+            <li data-i18n="price.p1">1 saat, Google Meet</li>
+            <li data-i18n="price.p2">Kişisel plan ve ders notları</li>
+            <li data-i18n="price.p3">İstersen ders kaydı</li>
+            <li data-i18n="price.p4">10 derslik paket</li>
+          </ul>
+          <a class="btn btn--gold" href="#iletisim" id="price-cta-private" data-i18n="price.cta">Yerini ayırt</a>
+        </article>
+        <article class="price reveal">
+          <h3 data-i18n="price.grpT">Grup dersi</h3>
+          <p class="price__desc" data-i18n="price.grpD">3–6 kişi, aynı seviye, aynı hedef.</p>
+          <div class="price__amount">350 <small>TL</small></div>
+          <p class="price__per" data-i18n="price.grpPer">kişi başı, ders başı</p>
+          <ul class="ticks">
+            <li data-i18n="price.g1">1 saat, Google Meet</li>
+            <li data-i18n="price.g2">Bol konuşma pratiği</li>
+            <li data-i18n="price.g3">Ders notları</li>
+            <li data-i18n="price.g4">10 derslik paket</li>
+          </ul>
+          <a class="btn btn--ghost" href="#iletisim" id="price-cta-group" data-i18n="price.grpCta">Gruba katıl</a>
+        </article>
+      </div>
+      <p class="note" data-i18n="price.note">Paket ödemesi başlamadan önce yapılıyor; 10 dersin günleri ve saatleri baştan belli.</p>
+    </div>
+  </section>
+
+  <!-- FREE PDFS -->
+  <section class="section section--paper" id="pdf">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow" data-i18n="pdf.eyebrow">Ücretsiz kaynaklar</p>
+        <h2 data-i18n-html="pdf.title">DELF kitapçıkları, <em>hediye</em>.</h2>
+        <p data-i18n="pdf.lead">Her seviye için hazırladığım çalışma kitapçığı. İndir, yazdır, çalış.</p>
+      </div>
+      <div class="pdfs">
+        <a class="pdf reveal" id="pdf-a1" href="assets/pdf/DELF-A1-esma-polyglot.pdf" download>
+          <span class="pdf__lvl">A1</span>
+          <span class="pdf__t" data-i18n="pdf.a1">DELF A1 kitapçığı</span>
+          <span class="pdf__m"><span>PDF · 5 MB</span><em data-i18n="pdf.dl">İndir ↓</em></span>
+        </a>
+        <a class="pdf reveal" id="pdf-a2" href="assets/pdf/DELF-A2-esma-polyglot.pdf" download>
+          <span class="pdf__lvl">A2</span>
+          <span class="pdf__t" data-i18n="pdf.a2">DELF A2 kitapçığı</span>
+          <span class="pdf__m"><span>PDF · 5 MB</span><em data-i18n="pdf.dl">İndir ↓</em></span>
+        </a>
+        <a class="pdf reveal" id="pdf-b1" href="assets/pdf/DELF-B1-esma-polyglot.pdf" download>
+          <span class="pdf__lvl">B1</span>
+          <span class="pdf__t" data-i18n="pdf.b1">DELF B1 kitapçığı</span>
+          <span class="pdf__m"><span>PDF · 5 MB</span><em data-i18n="pdf.dl">İndir ↓</em></span>
+        </a>
+        <a class="pdf reveal" id="pdf-b2" href="assets/pdf/DELF-B2-esma-polyglot.pdf" download>
+          <span class="pdf__lvl">B2</span>
+          <span class="pdf__t" data-i18n="pdf.b2">DELF B2 kitapçığı</span>
+          <span class="pdf__m"><span>PDF · 5 MB</span><em data-i18n="pdf.dl">İndir ↓</em></span>
+        </a>
+      </div>
+
+      <div class="keywords reveal">
+        <img src="assets/img/esma-laugh.webp" alt="" width="420" height="469" loading="lazy">
+        <div>
+          <h3 data-i18n="kw.title">Daha fazlası Instagram'da</h3>
+          <p data-i18n="kw.lead">Anahtar kelimeyi bana DM'den yaz, PDF'i hemen göndereyim.</p>
+          <div class="kw-list">
+            <span class="kw">ETRE <small data-i18n="kw.etre">être mi avoir mı</small></span>
+            <span class="kw">BON <small data-i18n="kw.bon">bon mu bien mi</small></span>
+            <span class="kw">JOUR <small data-i18n="kw.jour">jour mu journée mi</small></span>
+            <span class="kw">SON <small data-i18n="kw.son">son harf okunur mu</small></span>
+            <span class="kw">IFADE <small data-i18n="kw.ifade">20 kurtarıcı ifade</small></span>
+            <span class="kw">CUMLE <small data-i18n="kw.cumle">kurtarıcı cümleler</small></span>
+            <span class="kw">KONUS <small data-i18n="kw.konus">5 dakika planı</small></span>
+            <span class="kw">SURE <small data-i18n="kw.sure">kaç ayda konuşurum</small></span>
+          </div>
+          <a class="btn btn--gold btn--sm js-ig" id="kw-cta" href="https://ig.me/m/esma_polyglot" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+            <span data-i18n="kw.cta">Instagram'da DM at</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="hakkimda">
+    <div class="wrap about">
+      <div class="about__photo reveal">
+        <img src="assets/img/esma.webp" alt="Esma, Fransızca ve İngilizce öğretmeni" width="560" height="1067" loading="lazy">
+      </div>
+      <div class="about__text reveal">
+        <p class="eyebrow" data-i18n="about.eyebrow">Hakkımda</p>
+        <h2 data-i18n-html="about.title">Merhaba, ben <em>Esma</em>.</h2>
+        <p data-i18n="about.p1">Fransızca ve İngilizce öğretmeniyim. Öğrencilerimin çoğu Fransa'da yaşıyor: oturum için sınava hazırlanıyor, işte, okulda, hastanede derdini anlatmak istiyor.</p>
+        <p data-i18n="about.p2">Derslerimde kitap takip etmiyoruz. Önce senin hayatına bakıyorum, sonra sana lazım olan cümleleri, kuralları ve sınav tekniklerini adım adım çalışıyoruz. Zor kuralları Türkçe mantığıyla anlatıyorum, böylece ezberlemek yerine anlıyorsun.</p>
+        <p class="quote" data-i18n="about.quote">“Amacım dili öğretmek değil, o dilde rahat yaşamanı sağlamak.”</p>
+        <a class="btn btn--ghost js-ig" id="about-ig" href="https://instagram.com/esma_polyglot" target="_blank" rel="noopener" style="margin-top:2rem">@esma_polyglot</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORIES -->
+  <section class="section section--paper" id="ogrenciler">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow" data-i18n="st.eyebrow">Öğrencilerim</p>
+        <h2 data-i18n-html="st.title">Her öğrenci, <em>farklı</em> bir plan.</h2>
+      </div>
+      <div class="stories" id="stories">
+        <article class="story reveal">
+          <span class="story__goal" data-i18n="st.1g">Hastane · Fransızca</span>
+          <h3 data-i18n="st.1t">Doğuma hazırlanan öğrencim</h3>
+          <p data-i18n="st.1p">Hastanede ne diyeceğini bilmiyordu. Doğumdan önce kullanacağı bütün cümleleri birlikte hazırladık: kayıt, ağrıyı anlatmak, doktorun sorularını anlamak.</p>
+        </article>
+        <article class="story reveal">
+          <span class="story__goal" data-i18n="st.2g">Oturum · DELF A2</span>
+          <h3 data-i18n="st.2t">Oturum kartı için sınav</h3>
+          <p data-i18n="st.2p">10 derslik planda sınavın dört bölümünü tek tek çalışıyoruz; her dersin sonunda gerçek sınav formatında mini bir deneme var.</p>
+        </article>
+        <article class="story reveal">
+          <span class="story__goal" data-i18n="st.3g">İş · İngilizce</span>
+          <h3 data-i18n="st.3t">Toplantıda konuşabilmek</h3>
+          <p data-i18n="st.3p">Anlıyor ama konuşamıyorsan, derslerin çoğu konuşma. Senin işinden gerçek durumlarla toplantı, mülakat ve e-posta çalışıyoruz.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="sss">
+    <div class="wrap">
+      <div class="head head--center reveal">
+        <p class="eyebrow" data-i18n="faq.eyebrow">Sık sorulan sorular</p>
+        <h2 data-i18n-html="faq.title">Aklında <em>soru</em> kalmasın.</h2>
+      </div>
+      <div class="faq reveal">
+        <details id="faq-1"><summary data-i18n="faq.q1">Dersler nasıl yapılıyor?</summary><p data-i18n="faq.a1">Bütün dersler online, Google Meet'te ve 1 saat. Bilgisayardan ya da telefondan katılabilirsin. İstersen dersi kaydediyoruz, sonra tekrar izleyebiliyorsun.</p></details>
+        <details id="faq-2"><summary data-i18n="faq.q2">Deneme dersi gerçekten ücretsiz mi?</summary><p data-i18n="faq.a2">Evet. 15–30 dakikalık bir tanışma dersi. Seviyene bakıyorum, hedefini konuşuyoruz ve sana bir plan öneriyorum. Devam edip etmemek tamamen sana kalmış.</p></details>
+        <details id="faq-3"><summary data-i18n="faq.q3">Paket nasıl işliyor?</summary><p data-i18n="faq.a3">Dersler 10 derslik paket olarak satılıyor. Ödeme paket başlamadan yapılıyor ve 10 dersin günleri, saatleri baştan belirleniyor. Böylece düzenli ilerliyorsun.</p></details>
+        <details id="faq-4"><summary data-i18n="faq.q4">Hiç bilmiyorum, sıfırdan başlayabilir miyim?</summary><p data-i18n="faq.a4">Tabii. A1'den C1'e kadar her seviyeye ders veriyorum. Sıfırdan başlayanlar için plan en temel konuşma cümleleriyle başlıyor.</p></details>
+        <details id="faq-5"><summary data-i18n="faq.q5">Oturum için hangi seviye lazım?</summary><p data-i18n="faq.a5">1 Ocak 2026'dan beri çok yıllık oturum için A2, 10 yıllık kart için B1, vatandaşlık için B2 isteniyor. Tanışma dersinde hangi sınava, ne kadar sürede hazırlanabileceğini birlikte hesaplıyoruz.</p></details>
+        <details id="faq-6"><summary data-i18n="faq.q6">Ders kaçırırsam ne oluyor?</summary><p data-i18n="faq.a6">En az 24 saat önce haber verirsen dersi başka bir güne alıyoruz. Detayları paket başlamadan konuşuyoruz.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section--navy" id="iletisim">
+    <div class="wrap contact">
+      <div class="reveal">
+        <p class="eyebrow" data-i18n="ct.eyebrow">İletişim</p>
+        <h2 data-i18n-html="ct.title">Tanışma dersini <em>ayırt</em>.</h2>
+        <p style="margin-top:1rem;color:hsl(40 25% 80%)" data-i18n="ct.lead">Formu doldur ya da bana doğrudan yaz. Sana en uygun planı birlikte bulalım.</p>
+        <div class="contact__ways">
+          <a class="btn btn--wa" id="ct-whatsapp" href="#" target="_blank" rel="noopener" hidden>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+            WhatsApp
+          </a>
+          <a class="btn btn--gold js-ig" id="ct-instagram" href="https://ig.me/m/esma_polyglot" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+            <span data-i18n="ct.ig">Instagram'da "DERS" yaz</span>
+          </a>
+          <a class="btn btn--ghost" id="ct-calendar" href="#" target="_blank" rel="noopener" style="--fg:var(--paper);box-shadow:inset 0 0 0 1.5px hsl(40 40% 92% / .5)" hidden>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+            <span data-i18n="ct.cal">Takvimden saat seç</span>
+          </a>
+        </div>
+      </div>
+
+      <form class="form reveal" id="booking-form" novalidate>
+        <div class="field field--full">
+          <label for="f-name" data-i18n="f.name">Adın</label>
+          <input id="f-name" name="name" autocomplete="given-name" required>
+        </div>
+        <div class="field field--full">
+          <label data-i18n="f.lang">Hangi dil?</label>
+          <div class="seg">
+            <label><input type="radio" name="lang" value="fr" id="f-lang-fr" checked><span data-i18n="fr.title">Fransızca</span></label>
+            <label><input type="radio" name="lang" value="en" id="f-lang-en"><span data-i18n="en.title">İngilizce</span></label>
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-goal" data-i18n="f.goal">Hedefin</label>
+          <select id="f-goal" name="goal">
+            <option value="permit" data-i18n="f.g1">Oturum / vatandaşlık</option>
+            <option value="exam" data-i18n="f.g2">Sınav (DELF, TCF, IELTS...)</option>
+            <option value="work" data-i18n="f.g3">İş</option>
+            <option value="daily" data-i18n="f.g4">Günlük hayat</option>
+            <option value="other" data-i18n="f.g5">Başka bir şey</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-level" data-i18n="f.level">Seviyen</label>
+          <select id="f-level" name="level">
+            <option value="0" data-i18n="f.l0">Hiç bilmiyorum</option>
+            <option value="A1">A1</option>
+            <option value="A2">A2</option>
+            <option value="B1">B1</option>
+            <option value="B2+">B2+</option>
+            <option value="?" data-i18n="f.l5">Emin değilim</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-type" data-i18n="f.type">Ders türü</label>
+          <select id="f-type" name="type">
+            <option value="private" data-i18n="price.privT">Özel ders</option>
+            <option value="group" data-i18n="price.grpT">Grup dersi</option>
+            <option value="unsure" data-i18n="f.l5">Emin değilim</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-time" data-i18n="f.time">Uygun gün / saat</label>
+          <input id="f-time" name="time" data-i18n-ph="f.timePh" placeholder="ör. Salı akşam">
+        </div>
+        <div class="field field--full">
+          <label for="f-msg" data-i18n="f.msg">Not (isteğe bağlı)</label>
+          <textarea id="f-msg" name="msg" data-i18n-ph="f.msgPh" placeholder="Kısaca durumunu anlat..."></textarea>
+        </div>
+        <button class="btn btn--gold" type="submit" id="f-submit" data-i18n="f.submit">Gönder</button>
+        <p class="form__hint" id="f-hint" data-i18n="f.hintIg">Mesajın hazırlanıp kopyalanacak; Instagram'da bana yapıştırıp göndermen yeterli.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__in">
+    <span>© <span id="year">2026</span> Esma Polyglot</span>
+    <a class="js-ig" href="https://instagram.com/esma_polyglot" target="_blank" rel="noopener" id="footer-ig">Instagram @esma_polyglot</a>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
