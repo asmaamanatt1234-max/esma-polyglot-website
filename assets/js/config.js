@@ -5,7 +5,7 @@
 window.SITE_CONFIG = {
   // WhatsApp number in international format, digits only (e.g. "33612345678").
   // When empty, the form sends people to Instagram DM instead.
-  whatsapp: "",
+  whatsapp: "989146492046",
 
   // Instagram username (without @)
   instagram: "esma_polyglot",

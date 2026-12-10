@@ -364,3 +364,8 @@ p { margin: 0; }
   .logo span { display: none; }
   .faq details p { padding-right: 0; }
 }
+
+/* Per-level prices in the private lesson card */
+.levels { display: grid; grid-template-columns: repeat(5, 1fr); gap: .35rem; margin: -.6rem 0 1.6rem; }
+.levels span { display: grid; text-align: center; padding: .45rem 0; border-radius: 8px; background: hsl(0 0% 100% / .07); font: 500 .85rem/1.2 var(--mono); color: hsl(40 40% 92%); }
+.levels b { font-weight: 500; font-size: .7rem; color: var(--gold); letter-spacing: .08em; }
